@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum 1 Web Dasar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>ZAID SEC</h1>
+  <a href="https://wa.me/6281234567890" class="whatsapp" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+</a>
+<a href="https://instagram.com/username_kamu" target="_blank" class="ig-icon">
+    <i class="fa-brands fa-instagram"></i>
+</a>
+
+    <!-- Foto -->
+    <img src="logo web.png" alt="tidak ada foto" class="foto">
+
+ 
+    <section>
+    <h2>Zaid Cybersecurity</h2>
+    <p><em>Menghadirkan pertahanan digital kelas dunia untuk menjaga privasi dan integritas data pribadi Anda di era siber.</em></p>
+</section>
+
+<h2>Menyediakan Layanan</h2>
+
+<table border="1">
+    <tr>
+        <th>Katagori layana</th>
+        <th>Deskripsi</th>
+        <th>Contoh Implementasi/Layanan</th>
+    </tr>
+    <tr>
+        <td>Network Security</td>
+        <td>Melindungi infrastruktur jaringan dari akses tidak sah, penyalahgunaan, atau pencurian.</td>
+        <td>Firewall, Intrusion Detection/Prevention System (IDS/IPS), VPN, Network Access Control.</td>
+    </tr>
+    <tr>
+        <td>Application Securit</td>
+        <td>Melindungi aplikasi software dan website dari ancaman seperti malware atau manipulasi data.</td>
+        <td>Web Application Firewall (WAF), Secure Code Review, pengujian API.</td>
+    </tr>
+    <tr>
+        <td>Data Protection/Security</td>
+        <td>Mengamankan data sensitif baik saat disimpan (at rest) maupun dikirim (in transit).</td>
+        <td>Enkripsi data (Data Encryption), Data Loss Prevention (DLP), Backup & Recovery.</td>
+    </tr>
+    <tr>
+        <td>Identity & Access Management</td>
+        <td>Mengelola akses pengguna ke sistem dan memastikan hanya pihak berwenang yang masuk.</td>
+        <td>Multi-Factor Authentication (MFA), Single Sign-On (SSO), Privileged Access Management.</td>
+    </tr>
+</table>
+
+<h2>Formulir Pendaftaran</h2>
+
+<form onsubmit="return daftar()">
+    <input type="text" id="nama" placeholder="Nama Lengkap" required><br><br>
+    
+    <input type="email" id="email" placeholder="email " required><br><br>
+    
+    <input type="password" id="password" placeholder="Password" required><br><br>
+    
+    <select id="layanan">
+        <option>Network Security</option>
+        <option>Application Securit</option>
+        <option>Data Protection/Security</option>
+        <option>Identity & Access Management</option>
+    </select><br><br>
+    
+    <button type="submit">Daftar</button>
+</form>
+
+<p id="hasil"></p>
+
+  <footer>
+    <p>Copyright © 2026 - Zaid Sec</p>
+</footer> 
+
+<script src="JS.js" defer></script>
+
+    </body>
+
+</html>
+
+    
