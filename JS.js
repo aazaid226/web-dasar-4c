@@ -31,7 +31,7 @@ document.addEventListener("DOMContentLoaded", () => {
         console.log("Data Pendaftaran:", dataUser);
 
         alert(`
-Pendaftaran Berhasil 🚀
+Pendaftaran Berhasil 
 Nama: ${dataUser.nama}
 Email: ${dataUser.email}
 Layanan: ${dataUser.layanan}
@@ -75,7 +75,7 @@ Layanan: ${dataUser.layanan}
     const tombol = document.querySelector("#btn");
 
     if (judul) {
-        judul.textContent = "Zaid Cybersecurity 🔐";
+        judul.textContent = "Zaid Cybersecurity ";
         judul.style.color = "#00f0ff";
         judul.style.textShadow = "0 0 10px #00f0ff";
     }
